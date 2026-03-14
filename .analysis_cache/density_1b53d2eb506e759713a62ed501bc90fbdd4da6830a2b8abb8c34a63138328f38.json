@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 26,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Counted distinct, durable attributes by deduplicating overlapping items (SSO/identity, onboarding, telemetry/observability, copy polish, security/compliance, email deliverability, mobile reliability, data importers, goals, in‑app nudges/docs/rollouts, problem‑solving patterns, collaboration patterns, preferences, recurring operational themes, and personal interests — total 26). Stylistic filler phrases counted as short tone-only markers: \"checklist‑driven\", \"succinct\", \"metrics‑anchored\", and \"friendly banter and emojis\" (4). High distinctiveness and grounded-signal scores because the descriptor contains many specific technical domains, processes, preferences, and concrete personal details rather than generic tone statements."
+}

@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 24,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count includes discrete activities, skills, roles, goals, gear, and recurring behaviors (e.g., scrims, aim training, clip timestamping, hosting warmups/opening lobbies, cold-weather bike maintenance, winter-hike gear coordination, carrying safety gear, checklist approach, redundancies, specific gear like microspikes/gaiters/thermoses, carpool/gear-swap participation, etc.). Stylistic filler phrases counted as tone-only descriptors: concise, upbeat, emoji-friendly, light humor. Descriptor is highly distinctive and dense with durable, actionable signals; some small overlap between clip-related items and warmup/hosting mentions but overall strong for embedding use."
+}

@@ -1,0 +1,136 @@
+{
+  "discriminability": [
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-large",
+      "mean_pairwise_similarity": 0.4630703513649417,
+      "mean_nearest_neighbor_similarity": 0.5785703195252119,
+      "dispersion_score": 15.443373370714726,
+      "mrr": NaN
+    },
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-large",
+      "mean_pairwise_similarity": 0.7244144164228175,
+      "mean_nearest_neighbor_similarity": 0.8448826715943263,
+      "dispersion_score": 11.084513534013505,
+      "mrr": NaN
+    },
+    {
+      "dataset": "cross_dataset_alignment",
+      "embedding_model": "text-embedding-3-large",
+      "mean_pairwise_similarity": 0.6129843929300736,
+      "mean_nearest_neighbor_similarity": 0.9,
+      "dispersion_score": 0.06366592449934028,
+      "mrr": 0.95
+    },
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-small",
+      "mean_pairwise_similarity": 0.44872321376543806,
+      "mean_nearest_neighbor_similarity": 0.559002255395657,
+      "dispersion_score": 15.526138767465241,
+      "mrr": NaN
+    },
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-small",
+      "mean_pairwise_similarity": 0.6986466003545316,
+      "mean_nearest_neighbor_similarity": 0.8320035158980501,
+      "dispersion_score": 11.065317404537033,
+      "mrr": NaN
+    },
+    {
+      "dataset": "cross_dataset_alignment",
+      "embedding_model": "text-embedding-3-small",
+      "mean_pairwise_similarity": 0.5985811848004465,
+      "mean_nearest_neighbor_similarity": 0.95,
+      "dispersion_score": 0.0644424687012624,
+      "mrr": 0.975
+    }
+  ],
+  "signal_density": [
+    {
+      "dataset": "gpt5_pro",
+      "concrete_attribute_count": 37.0,
+      "stylistic_filler_count": 5.35,
+      "distinctiveness_score": 4.65,
+      "grounded_signal_score": 4.95,
+      "attribute_density_per_100w": 21.593,
+      "filler_per_100w": 3.17,
+      "summary_words": 171.85,
+      "compression_ratio": 0.414
+    },
+    {
+      "dataset": "mini_baseline",
+      "concrete_attribute_count": 23.55,
+      "stylistic_filler_count": 4.9,
+      "distinctiveness_score": 4.5,
+      "grounded_signal_score": 4.8,
+      "attribute_density_per_100w": 34.471,
+      "filler_per_100w": 7.268,
+      "summary_words": 68.5,
+      "compression_ratio": 0.167
+    }
+  ],
+  "semantic_stability": [
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-large",
+      "within_variant_similarity": 0.9106,
+      "variant_to_original_top1": 0.95,
+      "variant_identity_margin": 0.0574
+    },
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-small",
+      "within_variant_similarity": 0.903,
+      "variant_to_original_top1": 0.9333,
+      "variant_identity_margin": 0.0546
+    },
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-large",
+      "within_variant_similarity": 0.8728,
+      "variant_to_original_top1": 0.9833,
+      "variant_identity_margin": 0.1854
+    },
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-small",
+      "within_variant_similarity": 0.8567,
+      "variant_to_original_top1": 0.9667,
+      "variant_identity_margin": 0.1572
+    }
+  ],
+  "attribute_consistency": [
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-large",
+      "mean_adjacent_similarity": 0.9067,
+      "adjacent_similarity_std": 0.0266,
+      "month_count": 3.0
+    },
+    {
+      "dataset": "gpt5_pro",
+      "embedding_model": "text-embedding-3-small",
+      "mean_adjacent_similarity": 0.9003,
+      "adjacent_similarity_std": 0.0235,
+      "month_count": 3.0
+    },
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-large",
+      "mean_adjacent_similarity": 0.8831,
+      "adjacent_similarity_std": 0.022,
+      "month_count": 3.0
+    },
+    {
+      "dataset": "mini_baseline",
+      "embedding_model": "text-embedding-3-small",
+      "mean_adjacent_similarity": 0.8628,
+      "adjacent_similarity_std": 0.0197,
+      "month_count": 3.0
+    }
+  ]
+}

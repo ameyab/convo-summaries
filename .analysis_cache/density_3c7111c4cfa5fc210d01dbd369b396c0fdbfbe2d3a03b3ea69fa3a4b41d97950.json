@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 24,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count rationale: counted discrete, durable facts/traits (name, age, location, role/title, specific responsibilities and tooling/standards: SSO/onboarding, SOC2, DPA, ACS/SP metadata, auth SLAs (p95, error budgets), feature-flag rollouts, email warmups; processes: betas, triage/prioritization, go/no-go reviews, short retros; stakeholders: engineering, legal, ops; social organizer duties with concrete activities: snow hikes, boardgame nights; coffee enthusiast; sense of humor). Stylistic filler phrases counted separately: 'pragmatic', 'metrics-driven', 'coordinator' (generic), 'cross-functional', 'hands-on', 'reliable' (generic tone). Overall: descriptor is highly distinctive and dense in grounded signals due to many specific responsibilities, technical artifacts, metrics, and concrete personal details."
+}

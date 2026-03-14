@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 20,
+  "stylistic_filler_count": 5,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 4,
+  "notes": "Concrete attributes counted (20): name, age, location; community-builder role; book-club regular; preference for short essays; writes trivia openers; helps run panel/stream logistics; reliable mover/organizer trait; mover/organizer role; uses folding dolly; uses boxes; plans elevator-window logistics; trades pizza/seltzers for favors (barter preference); names houseplants (habit); enjoys low-stakes social nights; likes trivia; likes recaps; detail-oriented; supports friends with tools; supports friends with snacks; supports friends with clever quips. Stylistic filler phrases counted (5): friendly; practical; playful (tone modifier on trivia-writing); witty; “always ready to” (generic readiness phrasing). Distinctiveness rationale (4/5): descriptor contains many specific, actionable habits, tools, roles and barter/consumption details that make the profile fairly distinctive (book-club, logistics skills, folding dolly, pizza-for-favors, naming plants). It stops short of a 5 because it still includes several generic tone words. Grounded-signal rationale (4/5): high density of durable signals (activities, tools, logistics skills, recurring social preferences) useful for embeddings; some remaining adjectives are more tonal than informational, preventing a top score."
+}

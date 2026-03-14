@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 30,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Counted distinct concrete items: age (22), location (Detroit), role (event producer/marketer), community orientation, ops skills (AV, load‑ins, floorplans, gaff tape), promotion/metrics skills (social promotion, metrics-driven storytelling, IG growth, attendance tracking, mentor signups), affiliation (Organizer for Midwest Makers), organizer tasks (plans run‑of‑show, prints/QRs, coordinates volunteers, patches cable spaghetti), playlist curator + music taste (warm R&B, 2000s), travel‑deal sharer, connector activities (introduces candidates, preps resumes), and personality/working traits (practical, punctual, collaborative, detail‑oriented, creative chops, technical chops) — total 30. Stylistic filler counted as generic tone/adjectival phrasing that add less durable signal: community-minded, practical, punctual, collaborative, detail‑oriented, creative + technical chops (6). Distinctiveness=4 because the descriptor contains many specific, stable attributes (age, location, concrete skills, org affiliation, music taste) but also some generic traits; Grounded signal=5 because most information is concrete, task- and skill-focused and encodes durable user data for embeddings."
+}

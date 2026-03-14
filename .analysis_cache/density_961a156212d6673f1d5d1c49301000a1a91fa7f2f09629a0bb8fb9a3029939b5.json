@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 25,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Concrete attributes counted include specific interests (winter hiking, snow travel, low-exposure route selection, hot-drink optimization), explicit route guidance practices (mixed-experience group tactics, gentler spurs, packed-track preference, landmark-based turns, map checks, cairns/trees), goals (safety/inclusivity, actionable support), communication and problem-solving behaviors (concise/prescriptive/instructional style, measurement-precision, risk-aware approach, simple safeguards, checkable cues, stepwise prep), recurring themes (cocoa/thermos technique, marshmallow handling, foot-warmth reminders, avoiding windy saddles, subtle turn cues) and concrete preferences (full cocoa recipe, thermos preheat 2–3 minutes, pack mini marshmallows separately). Stylistic fillers counted as short, primarily tonal or generic phrases that add little durable identity: “preserving enjoyment,” “warm, encouraging tone,” “concise, prescriptive,” and “measurement‑precise.” Distinctiveness rated 5 because the descriptor contains many specific, retrievable habits and preferences (e.g., exact recipe and thermos timing) rather than only high-level tone. Grounded-signal density rated 5 because the text supplies numerous actionable, checkable details appropriate for embeddings that capture stable user behavior and preferences."
+}

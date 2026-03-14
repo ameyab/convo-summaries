@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 30,
+  "stylistic_filler_count": 8,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 4,
+  "notes": "I counted discrete, durable attributes and recurring traits (name, age, location, role split into product-ops and UX/communications, concrete tasks like beta launches, onboarding sub-skills: scripts, warm-up emails, cohort tracking, SSO/importer fixes; survey and QR flows, Looker dashboards; social reels, design, portfolio link; community/org and event types: Friendsgiving, group hikes, gallery opens; personality/working-style notes and coordination/UX responsibilities; and a cultural quirk: ‘team tacos’). Stylistic filler phrases are the generic tone adjectives and modifiers that add less durable signal: hands-on; pragmatic; detail-oriented; bilingual-friendly; collaborative; warm; reliable (as phrased); and the playful “firmly team tacos.” Distinctiveness rated 4/5 because the descriptor contains many specific skills, artifacts (portfolio link), and personal interests that make the profile identifiable. Grounded signal rated 4/5 because most of the text encodes concrete, actionable details useful for embeddings (tools, tasks, events, location/age), though it also includes several generic personality adjectives that slightly dilute density."
+}

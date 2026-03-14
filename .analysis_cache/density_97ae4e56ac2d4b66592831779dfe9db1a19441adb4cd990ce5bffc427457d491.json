@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 29,
+  "stylistic_filler_count": 3,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Count includes name, age, location, role (community builder/event host), specific activities (runs panels, runs icebreakers, two-line intros + fav tool), logistical tasks (prints, agendas, name tags, AV coordination, catering), accessibility practices (pronoun stickers, captions), mentoring focus and methods (public speaking, sticky-note maps, vivid openings), leadership of a bite-sized book club, listed hobbies (trivia nights, pastries, good coffee), and personality/working traits (warm, detail-oriented, reliable, collaborative, tech‑savvy, calm, witty). Stylistic filler phrases counted: generic-tone descriptors (\"Warm\"; the cluster \"reliable, collaborative, and tech‑savvy\" treated as a filler phrase grouping; and the closing phrase \"the calm, witty person who keeps small events humming\"). Distinctiveness rated 4/5 because the descriptor includes many specific, durable signals (logistics, methods, accessibility) but also some generic adjectives. Grounded signal density rated 5/5 because the text provides numerous concrete, actionable details useful for embeddings (tasks, methods, tools, and preferences)."
+}

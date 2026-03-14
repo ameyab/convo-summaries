@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 22,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Concrete attributes counted: age (37); location (Chicago-based); role (analytics + community programs lead); data ops skills: SQL; warehouse pipelines; dedupe logic; timezone/DST fixes; incremental runs; metric example (“unique households reached”); small dimension tables; equity tags; event logistics specifics: workshops; donation drives; gallery installs; volunteer coordination; comms/assets; personality/working style traits: collaborative; detail-oriented; pragmatic; integrative role: bridges analytics with community storytelling/execution; travel- and schedule-savvy. Stylistic filler phrases counted as generic tone elements: “Equally fluent in”; “hands‑on”; the adjective trio “collaborative, detail‑oriented, pragmatic” (counted as three); “bridges…storytelling and execution” (treated as partly stylistic/positioning). Distinctiveness rationale: descriptor includes many concrete, durable signals (age, location, role, technical skills, specific event types, a domain-specific metric), making it fairly distinctive (4/5) though it contains some generic adjectives. Grounded-signal rationale: high density of actionable, mappable signals for embeddings (technical terms, operational details, program types), so scored 5/5."
+}

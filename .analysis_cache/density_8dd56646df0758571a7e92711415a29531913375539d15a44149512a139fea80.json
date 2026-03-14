@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 26,
+  "stylistic_filler_count": 5,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Concrete attributes counted (26): age 35; Santa Fe–based; gallery director/curator; hands-on showrunner role; detail-oriented logistics lead; manages shipping; labeling; acclimation; pedestal specs; lighting choices; specific lighting preference (3500K from the left); community-focused; pragmatic; coordinates with local studios; channels proceeds to scholarships; organizes events; named event: Desert Bloom opening; named event: Valentine “pairs” night; produces small promo objects; collaborative; warm leader; aesthetic sensitivity; operational rigor; values clear timelines; team care (tea, hospitality); thoughtful visitor experience. Stylistic filler phrases counted (5): 'hands-on' (when not coupled with concrete actions), 'detail-oriented' (generic trait), 'community-focused' (broad label), 'warm leader'/'collaborative' (overlapping positive descriptors counted once), 'thoughtful visitor experience' (vague summary). Distinctiveness rationale: high — includes specific role, location, age, concrete responsibilities, named events, and an exact lighting spec, all durable signals (score 5). Grounded-signal rationale: very dense with actionable, persistent facts useful for embeddings (score 5)."
+}

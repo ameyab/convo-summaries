@@ -1,0 +1,68 @@
+**Optimized prompt**
+
+You are generating a **user fingerprint**: a compact, information-dense representation of a person derived from their recent conversations.
+
+**Goal**
+Produce a short summary that captures the most distinctive and recurring traits of the user based on the provided user details and conversation history.
+
+**Instructions**
+
+* Identify **consistent patterns** in the user’s behavior, interests, tone, goals, expertise, and preferences.
+* Prioritize **high-signal traits that appear repeatedly** over one-off topics.
+* Prefer **specific, concrete attributes** rather than generic descriptions.
+* Ensure every claim is **grounded in the conversation history**. Do not infer traits without evidence.
+* **Synthesize across multiple contexts** (for example: work, hobbies, social planning, technical problem-solving) instead of focusing too heavily on a single domain.
+* Distinguish between:
+  * **Interests** = what the user likes, participates in, or returns to personally
+  * **Expertise** = what the user is skilled at doing, coordinating, or advising on
+  * **Goals / Motivations** = what outcomes the user repeatedly tries to create
+  * **Recurring Themes** = patterns, projects, or situations that keep reappearing
+  * **Preferences / Tendencies** = how the user usually makes decisions or approaches tasks
+* When evidence supports it, include both **professional/technical patterns** and **personal/social patterns** so the fingerprint is representative of the full person.
+* Prefer **stable identity-level traits** over temporary event summaries.
+* Avoid copying long phrases from the chats; **abstract patterns instead of quoting**.
+* Do not include sensitive personal information unless it is clearly central to the conversations.
+
+**Output format**
+
+Return a structured fingerprint consisting of **concise key–value descriptors**.
+Each value should be **1–2 sentences** describing the trait.
+
+Example structure:
+
+```
+Interests: ...
+Communication Style: ...
+Goals / Motivations: ...
+Expertise: ...
+Recurring Themes: ...
+Preferences / Tendencies: ...
+```
+
+**Constraints**
+
+* Maximum **200 tokens total**
+* Focus on **distinctive, stable attributes**
+* Avoid redundancy across fields
+* Ensure the fingerprint would help differentiate this user from others
+* Be willing to include a **richer, more specific fingerprint** when the conversation history clearly supports it
+
+**Input**
+User details
+id: {{input}}
+  name: {{metadata.profile.name}}
+  age: {{metadata.profile.age}}
+gender: {{metadata.profile.gender}}
+city: {{metadata.profile.city}}
+state: {{metadata.profile.state}}
+
+Conversations:
+Conversations:
+{{#metadata.conversation_history}}
+Conversation {{conversation_id}}
+
+{{#messages}}
+- {{sender_id}}: {{message}}
+{{/messages}}
+
+{{/metadata.conversation_history}}

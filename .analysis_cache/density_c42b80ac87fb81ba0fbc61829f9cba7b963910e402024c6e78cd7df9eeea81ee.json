@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 24,
+  "stylistic_filler_count": 3,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Concrete attributes counted: name, age, gender, city/state, experienced, safety‑minded, day‑hiker, convivial trip contributor, group role 'cocoa coach', cocoa recipe ingredients/measurements (2 tbsp cocoa, 2 tbsp brown sugar, 1/2 tsp cinnamon, pinch cayenne, 1/8 tsp nutmeg, splash vanilla), thermos‑preheat tip, pinch‑of‑salt tip, gives practical route advice (behavior), specific route detail 'meadow‑loop spur', 'watch the cairn by the big fir' (landmark), prioritizes comfort/toe care, organized, nurturing, travel‑savvy (total 24). Stylistic filler phrases (3): 'experienced' (vague without context), 'convivial trip contributor' (social tone descriptor), 'organized, nurturing' (broad personality labels with limited specificity). Distinctiveness and grounded‑signal scored high because the descriptor includes many durable, specific signals (personal identifiers, location, concrete recipe, route/landmark knowledge, concrete care priorities) rather than only generic tone."
+}

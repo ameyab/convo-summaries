@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 29,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count rationale: I counted discrete, durable facts and recurring traits (age, gender, Denver, occupation/domain, ceramics role, four install responsibilities, specific lighting preference, research/UX skills and methods/tools, UTM/dashboard analytics, six personality/behavior traits, four specific gear items, orange beanie, tea preference, plus the operational competence statement) = 29. Stylistic filler phrases (6): practical; detail-oriented; collaborator; generous (as a qualifier); calm; community-minded — these are generic tonal descriptors rather than specific behavioral signals. Overall assessment: Highly distinctive and dense with grounded signals (specific tools, tasks, equipment, location, age, gender, lighting spec), making it very useful for embeddings. Note: contains personal identifiers (age, gender, location) which are durable but also sensitive if privacy is a concern."
+}

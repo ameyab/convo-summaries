@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 51,
+  "stylistic_filler_count": 9,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "The descriptor contains a high number of concrete, durable signals (roles, tools, channels, location, behavioral practices, logistical constraints, design preferences), which makes it well-suited for embeddings. Stylistic filler phrases counted are primarily values/tone language (e.g., \"rooted in faith and care,\" \"inclusive,\" \"hospitality/belonging,\" \"tangible impact,\" \"warm but directive,\" \"expresses gratitude and encouragement,\" \"calm, actionable feedback,\" \"simple hospitality,\" \"community connector/dependable point person\"). Distinctiveness rated 4 because many specifics (Atlanta, choir alto, HR, Canva/QR/email/social, oven capacity, green/gold palette, potlucks) are distinctive, though some value-language is generic. Grounded-signal density is high (5) due to many operational details and concrete preferences useful for personalization and clustering."
+}

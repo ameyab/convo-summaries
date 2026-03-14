@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 38,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count method: I counted distinct, durable attributes and recurring practical traits rather than headings or repeated words (e.g., 'diffusion' mentioned twice counted once). Examples of concrete attributes counted (not exhaustive): community-centered art exhibitions; visitor research; Typeform survey/intercepts; Zapier→Sheets data flows; UTM QRs; Looker dashboards; exhibit install; plinth specs/load; lighting with diffusion; tolerances; cleats; cable management; piloting early; instrumenting rigorously; iterating from field data; bilingual content; consent for quotes; short forms, time cues, optional email (friction reduction); remote-to-onsite coordination; onsite tweaks; concise recaps/dashboards; neutral-warm lighting (~3500K); matte finishes; clipboards; tea preference; lending/labeling spare hiking gear. Stylistic filler phrases counted: the tone/descriptive items that are less actionable—'brief', 'operational', 'collaborative', and 'light humor'. Distinctiveness: 5 — the descriptor includes many concrete tools, workflows, specs, and sensory preferences that uniquely characterize the user. Grounded signal density: 5 — high density of actionable, durable signals suitable for embeddings (tools, procedures, exact lighting temp, hardware practices, coordination patterns)."
+}

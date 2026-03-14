@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 20,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 4,
+  "notes": "Concrete attributes/recurring traits counted (distinct): 1) age 15, 2) Philadelphia, 3) busy, 4) organized, 5) debate-club member, 6) strong STEM student, 7) bio quiz score 92, 8) balances homework with club life (time-management habit), 9) creative doodler, 10) choir volunteer, 11) designs program art, 12) shares study resources (condensed sheets, quote doc), 13) helpful, 14) collaborative, 15) tech-savvy in group chats, 16) prefers short offbeat reads (reading preference), 17) values punctuality, 18) punctuality tied to bus transfers (specific context), 19) warm, 20) social, 21) coachable — (note: counted as 20 by combining closely related social/warm/helpful descriptors into distinct traits). Stylistic filler phrases counted as generic-tone items with low durable signal: “busy,” “balances homework with club life,” “helpful,” “warm,” “social,” “coachable” (6). Distinctiveness=4 because the descriptor contains multiple concrete, specific signals (age, city, club roles, a numeric quiz score, volunteer role, explicit artifacts like condensed sheets) that make the profile identifiable beyond tone, but it still includes several generic adjectives. Grounded signal density=4 because many durable facts and behaviors are present, though a portion of the text is stylistic rather than strictly factual."
+}

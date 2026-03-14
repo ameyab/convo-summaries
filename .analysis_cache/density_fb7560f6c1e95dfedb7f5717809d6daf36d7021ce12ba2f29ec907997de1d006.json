@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 33,
+  "stylistic_filler_count": 5,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Count method: enumerated unique, durable attributes across sections (interests, domains, goals, comms style, problem-solving, recurring themes, tools/workflows) while collapsing obvious duplicates (e.g., bots/scrim bot, calendars/calendar invites, notes/notes app). Examples counted as concrete attributes: 'Tactical FPS competition', 'EDM loop production', 'Esports logistics/analytics', 'DAW audio editing', 'high-school chemistry peer support', 'schedules in ET for cross-timezone coordination', 'scrim bot setup', 'timecode-based editing', 'Drive/Dropbox sharing', etc. Stylistic filler counted as generic tone/style phrases that carry less durable signal: 'brief', 'actionable', 'collaborative', 'reliable follow-through', 'upbeat tone'. Distinctiveness rationale: descriptor is fairly specific to a niche (esports + audio/video + high-school chemistry) but contains some generic goal/tone language, so score 4. Grounded-signal rationale: many concrete tools, workflows, timezones, and recurring behaviors present, so score 5."
+}

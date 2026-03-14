@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 36,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count rationale: I counted 36 distinct concrete attributes/recurring traits (technical domains like SAML/SSO, auth perf metrics, feature-flagged releases, cohort gating, email deliverability, monitoring; concrete goals and practices like low-friction onboarding, staged rollouts, p95 auth 185–220 ms, errors 0.02–0.1%, cohort cap 110–120; personal/location signals like Portland-based, PNW hiking, bike habits, 3500K lighting, microspikes, NOAA/WSDOT checks; collaboration patterns and operational practices). Stylistic filler phrases (4): “concise”, “metrics-first”, “dry-humored”, and the qualifier “boringly” (in “boringly stable”) — these encode tone rather than durable facts. Distinctiveness=5 because the descriptor contains many specific, uncommon signals (numeric thresholds, exact cohort sizes, lighting preference, local context) that make the embedding highly discriminative. Grounded signal density=5 because the text is rich in concrete, actionable, and persistent facts (metrics, tools, procedures, location, habits) rather than vague or ephemeral phrasing."
+}

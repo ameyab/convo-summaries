@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 24,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Counts: many concrete, durable signals (age, Minneapolis; role: engineering/product ops generalist; concrete tasks: ships small/low-risk fixes, logging, cache, reviews of SQL/timezone/dedupe, runtime estimates; event/AV lead duties: floorplans, monitors, cabling, load-in; organizer behavior: brings tools and checklists; outside-work specifics: coffee origin and prep preference, boardgame titles, prefers winter outings). Stylistic filler phrases counted: practical, hands‑on, reliable, detail‑focused, concise, pragmatic. Overall very distinctive and high in grounded, actionable signals for embeddings."
+}

@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 19,
+  "stylistic_filler_count": 3,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Counted discrete, durable items: age, location, role, SSO/onboarding ownership, vendor-security tasks (DPA/ACS URLs, SOC2 tracking), dashboard/alert authoring, SLA practice (p95 thresholds), error‑budget mindset, go/no‑go steward role, bringing charts, bringing calm, hands‑on maker, outdoors/hobbies (cyclist; hiker/microspikes), DIY woodworker, team-oriented, reliable under launch pressure (total 19). Stylistic fillers: pragmatic, practical, witty (3). Descriptor is high in grounded, actionable signals (specific responsibilities, artifacts, metrics) and fairly distinctive (4/5) though could add tech stack or domain context for maximal uniqueness."
+}

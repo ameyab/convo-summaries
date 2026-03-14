@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 55,
+  "stylistic_filler_count": 4,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Count method: tallied distinct, concrete attributes and recurring traits across sections (Core Interests, Professional/Technical Domains including specific tools/techniques, Goals, Communication Style behaviors, Problem-Solving tactics, Recurring Themes broken into discrete logistics/items, and Preferences/Tendencies). Examples counted as individual attributes include SSO, importers, UTMs, p95, Looker/boards, intercept surveys, Typeform→Sheets, reels/carousels, spreadsheets, QRs, carpool/gear/route planning, etc. Stylistic filler phrases counted as generic tone rather than durable signal: “concise”, “friendly”, “directive”, and “time-bound” (these convey tone but less actionable specificity). Rationale: descriptor is highly distinctive and dense with grounded signals (many tool-, process-, and behavior-level details) so it scores max for distinctiveness and grounded signal density."
+}

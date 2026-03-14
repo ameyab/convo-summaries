@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 45,
+  "stylistic_filler_count": 5,
+  "distinctiveness_score": 4,
+  "grounded_signal_score": 5,
+  "notes": "Concrete attributes counted by enumerating unique facts: demographics (age 17, female, Miami), activities (music, dance, esports, community engagement), specific interests (short-form video, playlists, choreography, choir/alto singing, sneaker drops), technical skills/equipment (transitions, speed ramps, 0.5 lens, overlays, loops, BPM/key, SFX), social ops (shot lists, scheduling, cross-promo, velocity checks), concrete goals, communication/coordination habits (timestamps, ETAs, shared docs, checklists), repeated content types and precise editing constraints (15–20s cuts, Latin-leaning playlists, glow-ups, bloopers), and visual/prop preferences (cozy+sparkle, gold pen+twine). Stylistic filler phrases counted: \"vibe-true,\" \"upbeat collaborator,\" \"crisp logistics,\" the mission-y phrasing \"grow reach while elevating friends and teams,\" and the somewhat generic label \"workflow- and metric-driven.\" Distinctiveness scored 4/5 — descriptor contains many specific, rare-to-generalize traits (age+location+skillset+content format) but also includes some common social-media goals. Grounded signal density scored 5/5 — high ratio of durable, actionable facts (skills, equipment, content formats, precise timing constraints, communication/operational habits) versus vague tone language."
+}

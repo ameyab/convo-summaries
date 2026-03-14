@@ -1,0 +1,7 @@
+{
+  "concrete_attribute_count": 40,
+  "stylistic_filler_count": 6,
+  "distinctiveness_score": 5,
+  "grounded_signal_score": 5,
+  "notes": "Descriptor contains ~40 distinct, durable attributes (age, location, specific game type/tasks, roles, technical skills, scheduling habits, concrete processes and content types). Stylistic/generic tone phrases counted (~6) include items like “direct,” “time-precise,” “collaborative,” “brief banter,” “review-driven,” and “plans ahead.” High distinctiveness (5) because of many domain-specific, repeatable signals (scrim structure, VOD workflow, clips/editing, ET scheduling, sneaker-related activities). Grounded-signal density is high (5): most lines encode actionable, long-lived facts useful for embeddings; only a few phrases are generic tone that could be downweighted if desired."
+}
